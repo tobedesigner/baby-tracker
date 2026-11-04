@@ -39,6 +39,17 @@ import type { MilestoneInput } from "../types";
 
 export const MILESTONES: MilestoneInput[] = [
   {
+    date: "2026-10-28",
+    endDate: "2026-11-02",
+    title: "第一次搭飛機出國",
+    who: ["uwa", "una"],
+    category: "travel",
+    place: "日本沖繩",
+    note: "第一次搭飛機，也是第一次出國。\n看了海豚表演，也第一次吃了洋蔥和青椒。",
+    tags: ["家庭旅遊", "出國", "沖繩", "副食品"],
+    highlight: true,
+  },
+  {
     date: "2026-10-26",
     title: "寶寶壓印體驗",
     who: ["uwa"],
