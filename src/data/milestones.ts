@@ -47,6 +47,13 @@ export const MILESTONES: MilestoneInput[] = [
     tags: ["習俗", "林口"],
   },
   {
+    date: "2026-11-14",
+    title: "吃可麗餅餅皮",
+    who: ["uwa", "una"],
+    category: "daily",
+    tags: ["副食品"],
+  },
+  {
     date: "2026-10-28",
     endDate: "2026-11-02",
     title: "第一次搭飛機出國",
