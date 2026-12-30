@@ -39,6 +39,22 @@ import type { MilestoneInput } from "../types";
 
 export const MILESTONES: MilestoneInput[] = [
   {
+    date: "2026-12-30",
+    title: "病毒感染感冒、右耳中耳炎",
+    who: ["una"],
+    category: "health",
+    note: "病毒感染引起的感冒，右耳有中耳炎。\n支氣管有痰音，咳嗽會越來越明顯，要加強注意。",
+    tags: ["感冒", "中耳炎"],
+  },
+  {
+    date: "2026-12-21",
+    title: "腺病毒休養一週後回公托",
+    who: ["uwa"],
+    category: "care",
+    note: "腺病毒休養一個禮拜後再去上學。\n老師說安安很棒，進教室出乎意料地沒有哭哭，還能自己慢慢探索環境！\n中午的粥也吃得乾乾淨淨，中午沒有另外餵奶。",
+    tags: ["公托"],
+  },
+  {
     date: "2026-12-13",
     title: "腺病毒感染",
     who: ["uwa"],
